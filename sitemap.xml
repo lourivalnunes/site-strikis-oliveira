@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://strikisadvogados.com.br/</loc>
+    <priority>1.00</priority>
+  </url>
+  
+  <url>
+    <loc>https://strikisadvogados.com.br/#areas</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://strikisadvogados.com.br/#sobre</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://strikisadvogados.com.br/#atendimento</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://strikisadvogados.com.br/#contato</loc>
+    <priority>0.80</priority>
+  </url>
+
+</urlset>
